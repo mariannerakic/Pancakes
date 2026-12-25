@@ -3,7 +3,7 @@
 
 Official implementation of:  
 > _Pancakes: Consistent Multi-Protocol Image Segmentation Across Biomedical Domains_.  
-> [Marianne Rakic](https://mariannerakic.github.io/), Siyu Gai, Etienne Chollet, [John V. Guttag](https://people.csail.mit.edu/guttag/), [Adrian V. Dalca](https://www.mit.edu/~adalca/)  
+> [Marianne Rakic](https://mariannerakic.github.io/), Siyu Gai, Etienne Chollet, [John V. Guttag](https://people.csail.mit.edu/guttag/), [Adrian V. Dalca](https://adalca.github.io/)  
 > [NeurIPS 2025](https://neurips.cc/virtual/2025/loc/san-diego/poster/119522).
 
 [website](https://pancakes.csail.mit.edu/) | [paper](https://arxiv.org/abs/2512.13534)
